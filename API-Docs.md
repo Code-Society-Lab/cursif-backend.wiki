@@ -1,6 +1,14 @@
 # API documentations
 Cursif is built completely with [GraphQL](https://graphql.org/). Thus, all request are made by graphql queries and mutation requests.
 
+```
+Production:
+No endpoint yet
+
+Development:
+http://localhost:4000/api
+```
+
 > Note: In development, all requests can be done via GraphiQL at [http://localhost:4000/graphiql](http://localhost:4000/graphiql)
 
 ## User and Authentication
