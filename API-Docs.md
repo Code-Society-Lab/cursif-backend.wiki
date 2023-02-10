@@ -89,6 +89,7 @@ mutation {
     token
   }
 }
+```
 
 #### Query myself
 
