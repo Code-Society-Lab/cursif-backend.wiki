@@ -60,7 +60,7 @@ include your `first_name` and `last_name`.
 Ex.
 ```graphql
 mutation {
-  register(username: "ghopper", email: "grace.hopper@email.com", passowrd: "GraceHopper!") {
+  register(username: "ghopper", email: "grace.hopper@email.com", password: "GraceHopper!") {
      id
   }
 }
