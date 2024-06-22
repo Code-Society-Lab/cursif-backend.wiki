@@ -59,3 +59,24 @@ Here are a few helpful tutorials to get started with Git, GitHub, and contributi
 - [Getting Started with GitHub](https://docs.github.com/en/get-started)
 - [Contributing to a project on GitHub](https://docs.github.com/en/get-started/quickstart/contributing-to-projects)
 - [Setting up Git](https://docs.github.com/en/get-started/quickstart/set-up-git)
+
+## Resources
+  
+### Elixir
+
+- [Official website](https://elixir-lang.org)  
+- [Docs](https://hexdocs.pm/elixir)
+- [Style guide](https://github.com/christopheradams/elixir_style_guide)
+- [Mix](https://hexdocs.pm/mix/1.14/Mix.html)
+
+### Phoenix
+  
+- [Official website](https://www.phoenixframework.org/)
+- [Docs](https://hexdocs.pm/phoenix)
+- [Guides](https://hexdocs.pm/phoenix/overview.html)
+- [Ecto](https://hexdocs.pm/ecto/)
+
+### Absinthe & GraphQL
+  
+- [Absinthe docs](https://hexdocs.pm/absinthe/overview.html)
+- [GraphQL](https://graphql.org/)
