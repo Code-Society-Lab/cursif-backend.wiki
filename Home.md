@@ -2,9 +2,7 @@
 
 ## Welcome to cursif's wiki!
 
-This wiki is designed for old and new contributors and Cursif developers, that wish to learn everything necessary to easily install and contribute to Cursif. It includes a guide on how to get started with Cursif, the [API documentation](#), and more (to come).  
-
-This wiki is for old and new contributors and Cursif developers. It includes a guide on how to get started with Cursif, the [API documentation](#), and more (to come).  
+This wiki is designed for old and new contributors and Cursif developers, that wish to learn everything necessary to easily install and contribute to Cursif. It includes a guide on how to get started with Cursif, the [API documentation](https://github.com/Code-Society-Lab/cursif-backend/wiki/API-Docs), and more (to come).  
 
 > ⚠️ Cursif officially support **Linux**, and **MacOS** only. Although it should work on **Windows**, it could have unexpected behavior or errors. Consequentially, this guide has been constructed around Linux (Ubuntu), and MacOS.
 >
