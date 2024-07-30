@@ -2,7 +2,7 @@ Cursif is built with [GraphQL](https://graphql.org/), a query language for APIs.
 
 Code Society's endpoint: `https://api.codesociety.xyz/api`
 
-## Getting Start
+# Getting Start
 If you are new with GraphQL, we recommend that you read [GraphQL's Introduction](https://graphql.org/learn/). 
 
 Cursif GrapQL endpoint is at `/api`. You can use the official Code Society Instance `https://api.codesociety.xyz/api`.
